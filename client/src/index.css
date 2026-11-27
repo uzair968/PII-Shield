@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Public Sans", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  code, pre, textarea.font-mono, .font-mono {
+    font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+}
+
+/* Accessibility Font Scaling */
+html[data-font-scale="sm"] {
+  font-size: 14px;
+}
+html[data-font-scale="md"] {
+  font-size: 16px;
+}
+html[data-font-scale="lg"] {
+  font-size: 18px;
+}
+
+/* Official High Contrast Mode Overrides */
+html.high-contrast body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+html.high-contrast .hc-surface {
+  background-color: #0a0a0a !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html.high-contrast .hc-surface-alt {
+  background-color: #141414 !important;
+  color: #ffffff !important;
+  border-color: #ffd700 !important;
+}
+
+html.high-contrast .hc-muted {
+  color: #e5e7eb !important;
+}
+
+html.high-contrast .hc-heading {
+  color: #ffd700 !important;
+}
+
+html.high-contrast .hc-btn-primary {
+  background-color: #ffd700 !important;
+  color: #000000 !important;
+  border: 2px solid #ffffff !important;
+  font-weight: 700 !important;
+}
+
+html.high-contrast .hc-btn-secondary {
+  background-color: #000000 !important;
+  color: #ffd700 !important;
+  border: 2px solid #ffd700 !important;
+}

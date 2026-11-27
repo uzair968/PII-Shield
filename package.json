@@ -1,0 +1,16 @@
+{
+  "name": "pii-shield",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PII Shield — Official Data Sanitization & Compliance Portal",
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test:engine": "node --test client/src/engine/piiEngine.test.js",
+    "test:server": "node --test server/tests/api.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
